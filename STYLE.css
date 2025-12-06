@@ -1,0 +1,1867 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+}
+
+
+
+section {
+    padding: 70px 8%;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.logo {
+    font-weight: 700;
+    font-size: 3.3em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(2, 2, 2);
+    text-transform: uppercase;
+    margin: 40px 0 20px 0;
+    margin-top: 5px;
+    margin-left: -50px;
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, lfr));
+    gap: 30px;
+    padding: 0px 20px;
+}
+.logo-div {
+width: 30%;
+}
+.logo span{
+    color: #F6D238;
+}
+ul {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(2, 2, 2);
+    width: 40%;
+    list-style: none;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    color: white;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    padding: auto;
+}
+
+ul li {
+padding: 10px 25px;
+}
+ul li a {
+    text-decoration: none;
+    color: #999;
+    transition: 0.5px;
+    font-size: 1.1em;
+    font-weight: 500;
+    margin: 0 10px;
+}
+ul li a:hover {
+    background-color: rgb(121, 133, 134);
+    padding: 15px;
+    color: black;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.btn-header {
+    width: 30%;
+    display: flex;
+    justify-content: end;
+}
+.btn a{
+    text-decoration: none;
+    color: #030303;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    
+}
+.btn {
+    color: black;
+    background-color:#F6D238;
+    border: 2px solid #030303;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 5px 5px 30px black;
+    transition: 0.5s;
+    
+}
+.btn:hover {
+background-color: #f1f1f1;
+transform: rotate(5deg);
+}
+.btn i {
+    margin-right: 5px;
+}
+.home-section {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+}
+.page{
+    overflow-x: hidden;
+
+}
+.home-section .left {
+    position: relative;
+    height: 500px;
+    width: 600px;
+}
+.home-section .left img {
+    position: absolute;
+    object-fit: cover;
+    border: 8px solid #fff;
+    box-shadow: 5px 5px 30px black;
+    border-radius: 2rem;
+
+}
+.home-section .left-image-1 {
+width: 350px;
+height: 500px;
+transition: 0.5s;
+
+}
+.home-section .left-image-1:hover {
+    transform: scale(1.1) rotate(10dg);
+}
+.home-section .left-image-2 {
+    width: 300px; 
+    height: 350px;
+    top: 150px;
+    left: 250px;
+    transition: 0.5s;
+    
+}
+.home-section .left-image-2:hover {
+    transform: scale(1.1) rotate(-10dg);
+}
+
+.see-video{
+border: 0;
+display: flex;
+background-color: transparent;
+align-items: center;
+cursor: pointer;
+}
+.buttons {
+    display: flex;
+    align-items: center;
+}
+.see-video span {
+margin-left: 25px;
+font-weight: bold;
+}
+.video-bg {
+    margin-left: 20px;
+    background: url(logo1.png);
+    height: 50px;
+    width: 50px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 5px 5px 30px black;
+}
+.play-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 5px 5px 30px black;
+    right: -20px;
+    transform: translate(-20%,50%);
+}
+.play-btn i {
+    color: #cf0711;
+}
+.buttons .btn {
+position: relative;
+top: 30px;
+left: 20px;
+background-color: #676672;
+}
+.text-right strong {
+    color: #fffef9;
+}
+.destinations .title{
+    font-size: 30px;
+}
+.desc-button{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+ .second {
+    margin-left: 20px;
+}
+ 
+
+  .title{
+    top: -125px;
+    position: relative;
+    left: 200px;
+    color: #fcfbf9;
+  }
+
+ .small-desc{
+     top: -125px;
+    position: relative;
+    left: 200px;
+    white-space: nowrap;
+    hyphens: auto;
+    width: 100%;
+    font-size: 15px;
+ }
+
+
+ .image1 .description1 p{
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0 10px;
+transition: opacity 0.5s ease-in-out, padding 0.5s ease-in-out;
+
+
+ }
+ .image1:hover .description1 p{
+    opacity: 1;
+    max-height: 200px;
+    padding: 10px;
+
+    
+ }
+ .image1:hover img{
+    opacity: 0.8;
+    transition: opacity 0.3 ease;
+    position: relative;
+    top: -300;
+   
+ }
+ .gallerie{
+    position: relative;
+    margin-top: 400px;
+    bottom: 850px;
+    margin-right: auto;
+    margin-left: auto;
+ }
+ .image1{
+    position: relative;
+    width: 400px;
+    height: 350px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+    margin-left: 50px;
+ 
+ }
+ .image1 .description1{
+position: absolute;
+bottom: 170px;
+transform: translateX(-50%);
+width: 95%;
+background-color: #f1f1f1;
+border-radius: 8px;
+box-shadow: 0 5px 15px rgba(0,0,0.2);
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0;
+transition: opacity 0.4s ease-out, max-height 0.4s ease-out, bottom 0.4s ease-out, padding 0.4s ease-out;
+z-index: 10;
+margin-left: 600px;
+
+}
+.image1:hover .description1 {
+opacity: 1;
+max-height: 250px;
+padding: 15px 10px;
+}
+.image1 .description1 p{
+    font-family: 'open Sans', 'Roboto', sans-serif;
+    font-size: 0.95em;
+    font-weight: 400;
+    line-height: 1.65;
+    text-align: left;
+    margin: 10px 0 0 0;
+    opacity: 1;
+    max-height: none;
+
+}
+.image1 img{
+    transform: translateY(-125px);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.digitaux{
+    margin-top: 850px;
+    bottom: 1350px;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 800px;
+    max-width: 90%;
+    margin-left: 200px;
+    margin-right: auto;
+}
+.digitaux p, .digitaux h1{
+    position: relative;
+    
+}
+.image2 .description2 p{
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0 10px;
+transition: opacity 0.5s ease-in-out, padding 0.5s ease-in-out;
+
+
+ }
+ .image2:hover .description2 p{
+    opacity: 1;
+    max-height: 200px;
+    padding: 10px;
+
+    
+ }
+ .image2:hover img{
+    opacity: 0.8;
+    transition: opacity 0.3 ease;
+    position: relative;
+    top: -300;
+   
+ }
+ .destinations .gallerie .digitaux .image2 img{
+    position: relative;
+    top: 300px;
+    height: 350px;
+    
+ }
+ .image2{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+    
+ }
+ .image2 .description2{
+position: absolute;
+bottom: 250px;
+transform: translateX(-50%);
+width: 95%;
+background-color: #f1f1f1;
+border-radius: 8px;
+box-shadow: 0 5px 15px rgba(0,0,0.2);
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0;
+transition: opacity 0.4s ease-out, max-height 0.4s ease-out, bottom 0.4s ease-out, padding 0.4s ease-out;
+z-index: 10;
+margin-left: -350px;
+
+}
+.image2:hover .description2 {
+opacity: 1;
+max-height: 250px;
+padding: 15px 10px;
+}
+.image2 .description2 p{
+    font-family: 'open Sans', 'Roboto', sans-serif;
+    font-size: 0.95em;
+    font-weight: 400;
+    line-height: 1.65;
+    text-align: left;
+    margin: 10px 0 0 0;
+    opacity: 1;
+    max-height: none;
+
+}
+.image2 img{
+    transform: translateY(-125px);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+
+.solaire{
+    margin-top: -250px;
+    position: relative;
+    display: flex;
+    gap: 30px;
+    width: 800px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: -600px;
+}
+.image3 .description3 p{
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0 10px;
+transition: opacity 0.5s ease-in-out, padding 0.5s ease-in-out;
+
+
+ }
+ .image3:hover .description3 p{
+    opacity: 1;
+    max-height: 200px;
+    padding: 10px;
+
+    
+ }
+ .image3:hover img{
+    opacity: 0.8;
+    transition: opacity 0.3 ease;
+    position: relative;
+    top: -300;
+   
+ }
+  .solaire .image3 img{
+    position: relative;
+    top: 300px;
+    height: 350px;
+    
+ }
+ .image3{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+    margin-left: -1350px;
+    
+ }
+ .image3 .description3{
+position: absolute;
+bottom: -100px;
+transform: translateX(-50%);
+width: 95%;
+background-color: #f1f1f1;
+border-radius: 8px;
+box-shadow: 0 5px 15px rgba(0,0,0.2);
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0;
+transition: opacity 0.4s ease-out, max-height 0.4s ease-out, bottom 0.4s ease-out, padding 0.4s ease-out;
+z-index: 10;
+margin-left: 600px;
+
+}
+.image3:hover .description3 {
+opacity: 1;
+max-height: 250px;
+padding: 15px 10px;
+}
+.image3 .description3 p{
+    font-family: 'open Sans', 'Roboto', sans-serif;
+    font-size: 0.95em;
+    font-weight: 400;
+    line-height: 1.65;
+    text-align: left;
+    margin: 10px 0 0 0;
+    opacity: 1;
+    max-height: none;
+
+}
+.image3 img{
+    transform: translateY(-125px);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.Progressifs{
+    margin-top: 1700px;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 800px;
+    max-width: 90%;
+    margin-left: -800px;
+    margin-right: 0;
+    bottom: 1330px;
+}
+.Progressifs p, .Progressifs h1{
+    position: relative;
+    
+}
+.image4 .description4 p{
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0 10px;
+transition: opacity 0.5s ease-in-out, padding 0.5s ease-in-out;
+
+
+ }
+ .image4:hover .description4 p{
+    opacity: 1;
+    max-height: 200px;
+    padding: 10px;
+
+    
+ }
+ .image4:hover img{
+    opacity: 0.8;
+    transition: opacity 0.3 ease;
+    position: relative;
+    top: -300;
+   
+ }
+ .Progressifs .image4 img{
+    position: relative;
+    top: 300px;
+    height: 350px;
+    
+ }
+ .image4{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+    
+ }
+ .image4 .description4{
+position: absolute;
+bottom: -75px;
+transform: translateX(-50%);
+width: 95%;
+background-color: #f1f1f1;
+border-radius: 8px;
+box-shadow: 0 5px 15px rgba(0,0,0.2);
+opacity: 0;
+max-height: 0;
+overflow: hidden;
+padding: 0;
+transition: opacity 0.4s ease-out, max-height 0.4s ease-out, bottom 0.4s ease-out, padding 0.4s ease-out;
+z-index: 10;
+margin-left: -350px;
+
+}
+.image4:hover .description4 {
+opacity: 1;
+max-height: 250px;
+padding: 15px 10px;
+}
+.image4 .description4 p{
+    font-family: 'open Sans', 'Roboto', sans-serif;
+    font-size: 0.95em;
+    font-weight: 400;
+    line-height: 1.65;
+    text-align: left;
+    margin: 10px 0 0 0;
+    opacity: 1;
+    max-height: none;
+
+}
+
+.image4 img{
+    transform: translateY(-125px);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+
+
+body {
+   
+    position: relative;
+    
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: rgb(121, 133, 134);
+    color: rgb(15, 15, 15);
+}
+
+
+
+
+
+/* ... autres styles de l'en-tête ... */
+
+.boutique-main {
+    padding: 40px 5%;
+}
+
+.page-title {
+    text-align: center;
+    color: #3f4a56;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+/* --- Styles des Filtres --- */
+
+.category-filters {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    background-color: white;
+    color: #3f4a56;
+    border: 1px solid #ccc;
+    padding: 10px 25px;
+    margin: 5px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.filter-btn.active {
+    background-color: #ffc107;
+    color: #3f4a56;
+    border-color: #ffc107;
+}
+
+/* ------------------------------------- */
+/* --- GRILLE DE PRODUITS (3 Colonnes) --- */
+/* ------------------------------------- */
+
+.product-grid {
+    display: grid;
+    /* Crée 3 colonnes de taille égale */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; /* Espace entre les cartes */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- RESPONSIVE DESIGN (Adaptation à la taille de l'écran) --- */
+/* Tablette */
+@media (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 colonnes sur tablette */
+    }
+}
+/* Mobile */
+@media (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: 1fr; /* 1 colonne sur mobile */
+    }
+}
+
+
+/* --- Styles de la Carte Produit --- */
+
+.product-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+    /* Assure que chaque carte occupe le même espace, même sans description longue */
+    display: flex;
+    flex-direction: column;
+}
+
+/* GALERIE D'IMAGES */
+
+.image-gallery {
+    padding: 10px;
+    background-color: #f8f8f8;
+}
+
+.main-image-container {
+    width: 100%;
+    height: 200px; 
+    margin-bottom: 10px;
+    display: flex; /* Centrer l'image principale */
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+.main-product-img.zoomed {
+    /* Le 'transform: scale(X)' fait le zoom. 1.8 est un bon niveau. */
+    transform: scale(1.8); 
+    /* Définit l'origine du zoom pour qu'il soit centré ou suit la souris (via JS) */
+    transform-origin: center center; 
+    /* Transition pour un effet doux */
+    transition: transform 0.3s ease-in-out; 
+}
+
+.main-product-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* L'image est contenue sans être coupée */
+}
+
+.thumbnails {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding-bottom: 5px;
+}
+
+.thumb {
+    width: 60px; 
+    height: 60px;
+    object-fit: cover;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: all 0.3s;
+}
+
+.thumb.active {
+    border-color: #ffc107; /* Bordure jaune pour l'image sélectionnée */
+    opacity: 1;
+}
+
+/* INFORMATIONS PRODUIT */
+
+.product-info {
+    padding: 15px;
+    text-align: center;
+    flex-grow: 1; /* Permet aux infos de s'étendre et d'aligner les boutons 'Acheter' */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    color: #777;
+    font-size: 0.85em;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.product-name {
+    color: #3f4a56;
+    font-size: 1.4em;
+    margin: 5px 0 10px 0;
+}
+
+.description {
+    color: #555;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 1.6em;
+    color: #3f4a56;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.buy-link {
+    /* Bouton WhatsApp */
+    display: block; /* Prend toute la largeur */
+    background-color: #34af23; /* Couleur WhatsApp */
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.buy-link:hover {
+    background-color: #2e9c1f;
+}
+
+
+
+/* --- Styles pour le Container de Pagination --- */
+.pagination-container {
+    text-align: center;
+    padding: 30px 0;
+    
+}
+
+.pagination {
+    display: inline-block;
+
+}
+.pagination a{
+    background-color:#ffc107;
+}
+
+.page-link {
+    color: #333;
+    float: left;
+    padding: 8px 16px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    margin: 0 4px;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+.page-link:hover:not(.active) {
+    background-color: #f0f0f0;
+}
+
+/* Style de la page active (où l'utilisateur se trouve) */
+.page-link.active {
+    background-color: #FFC107; /* Votre couleur d'accent */
+    color: #fffefd;
+    border: 1px solid #FFC107;
+}
+
+
+
+
+
+/* ---------------------------------------------------- */
+/* --- SECTION ENGAGEMENTS (COMMITMENT SECTION) --- */
+/* ---------------------------------------------------- */
+
+.commitment-section {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: #ffffff; /* Fond Blanc ou très clair */
+    margin-top: -800px;
+}
+
+.commitment-section h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.commitment-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.commitment-item {
+    flex: 1; /* Distribue l'espace également */
+    max-width: 300px;
+    padding: 20px;
+    text-align: center;
+}
+
+.commitment-item .icon {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.commitment-item h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.commitment-item p {
+    font-size: 0.95em;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .commitment-grid {
+        flex-direction: column; /* Empile les éléments sur mobile */
+    }
+    .commitment-item {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+
+
+
+
+
+
+/* --- Variables de Base (À Harmoniser avec votre site) --- */
+:root {
+    --color-primary: #333; /* Titres, Texte principal */
+    --color-accent: #ffc107; /* Boutons, Accents (Jaune/Or) */
+    --color-background-light: #f9f9f9; /* Arrière-plan des sections */
+    --color-text-light: #555; /* Sous-texte */
+}
+
+/* --- Structure et Conteneur --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.about-page {
+    padding-top: 50px; /* Espace après la barre de navigation */
+}
+
+/* --- Styles Généraux des Titres --- */
+.page-title {
+    font-size: 2.5em;
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.about-page h2 {
+    font-size: 1.8em;
+    color: var(--color-primary);
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* --- 1. Section Mission (Introduction) --- */
+.section-mission {
+    padding: 40px 0;
+    text-align: left;
+}
+
+.section-mission .content-block {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.section-mission p {
+    font-size: 1.1em;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: var(--color-text-light);
+}
+
+/* --- 2. Section Valeurs Fondamentales --- */
+.section-values {
+    padding: 60px 0;
+    background-color: var(--color-background-light);
+}
+
+.values-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.value-item {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+}
+
+.value-icon {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.value-item h3 {
+    font-size: 1.25em;
+    color: var(--color-primary);
+    margin-bottom: 10px;
+}
+
+.value-item p {
+    font-size: 0.95em;
+    color: var(--color-text-light);
+}
+
+/* --- 3. Section Équipe et CTA --- */
+.section-team-cta {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.team-intro {
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+    font-size: 1.1em;
+    color: var(--color-text-light);
+}
+
+/* Style du Call to Action (CTA) */
+.cta-block {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 40px 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cta-block h3 {
+    color: white;
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+.cta-block p {
+    font-size: 1em;
+    margin-bottom: 25px;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-cta:hover {
+    background-color: #e0ac00; /* Ombre du Jaune/Or */
+}
+
+/* --- Responsive (Mobile) --- */
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 2em;
+    }
+    
+    .section-mission h2, .about-page h2 {
+        font-size: 1.5em;
+    }
+
+    .values-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+/* 1. Rendre le parent (image-gallery) référent pour le positionnement */
+.image-gallery {
+    position: relative; /* CRUCIAL : Permet de positionner le badge absolument par rapport à cette section */
+    /* ... vos autres styles pour .image-gallery restent ici ... */
+}
+
+/* 2. Style de la pastille de promotion */
+.promo-badge {
+    position: absolute; /* Positionne l'élément par rapport à .image-gallery */
+    top: 10px;          /* Distance du haut */
+    right: 10px;        /* Distance du côté droit */
+    
+    /* Style visuel */
+    background-color: #E74C3C; /* Couleur vive, souvent rouge ou orange, pour l'urgence */
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px; /* Coins légèrement arrondis pour un look moderne */
+    font-size: 0.9em;
+    font-weight: bold;
+    z-index: 10;        /* Assure que le badge est au-dessus de l'image */
+    
+    /* Petite ombre pour un effet 3D */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    
+    /* Optionnel : Rotation légère pour attirer l'attention */
+    /* transform: rotate(5deg); */ 
+}
+.promo-badge1{
+    position: absolute; /* Positionne l'élément par rapport à .image-gallery */
+    top: 10px;          /* Distance du haut */
+    right: 10px;        /* Distance du côté droit */
+    
+    /* Style visuel */
+    background-color: #1690e2; /* Couleur vive, souvent rouge ou orange, pour l'urgence */
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px; /* Coins légèrement arrondis pour un look moderne */
+    font-size: 0.9em;
+    font-weight: bold;
+    z-index: 10;        /* Assure que le badge est au-dessus de l'image */
+    
+    /* Petite ombre pour un effet 3D */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    
+    /* Optionnel : Rotation légère pour attirer l'attention */
+    /* transform: rotate(5deg); */ 
+
+}
+.promo-badge2{
+    position: absolute; /* Positionne l'élément par rapport à .image-gallery */
+    top: 10px;          /* Distance du haut */
+    right: 10px;        /* Distance du côté droit */
+    
+    /* Style visuel */
+    background-color: #16e216; /* Couleur vive, souvent rouge ou orange, pour l'urgence */
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px; /* Coins légèrement arrondis pour un look moderne */
+    font-size: 0.9em;
+    font-weight: bold;
+    z-index: 10;        /* Assure que le badge est au-dessus de l'image */
+    
+    /* Petite ombre pour un effet 3D */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    
+    /* Optionnel : Rotation légère pour attirer l'attention */
+    /* transform: rotate(5deg); */ 
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================== */
+/* === STYLES POUR LA PAGE COMMANDE LENTILLES === */
+/* ============================================== */
+
+.lenses-main {
+    padding: 50px 20px;
+    background-color: #f8f9fa; /* Fond très clair pour le professionnalisme */
+    min-height: 80vh; /* Assure que le fond couvre la majorité de l'écran */
+}
+
+.lenses-form-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.lenses-form-container h1 {
+    text-align: center;
+    color: #0b0f13; /* Bleu marine, couleur de confiance */
+    margin-bottom: 10px;
+    font-size: 2.2em;
+}
+
+.intro-text {
+    text-align: center;
+    color: #6c757d;
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+/* Style des étapes/fieldset */
+.step-fieldset {
+    border: 1px solid #dee2e6;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+.step-fieldset legend {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #004080;
+    padding: 0 10px;
+}
+
+/* Style des groupes de formulaires */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #343a40;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="tel"],
+.form-group select,
+.form-group input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #007bff; /* Bordure bleue au focus */
+    outline: none;
+}
+
+/* Style du bouton d'envoi (CTA) */
+.submit-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.cta-submit-button {
+    background-color: #2980b9; /* Bleu (Confiance, Envoi) */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 8px rgba(41, 128, 185, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cta-submit-button:hover {
+    background-color: #2471a3;
+}
+
+.guarantee-text {
+    margin-top: 15px;
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+/* RESPONSIVE pour mobile */
+@media (max-width: 600px) {
+    .lenses-form-container {
+        padding: 20px;
+    }
+    .lenses-form-container h1 {
+        font-size: 1.8em;
+    }
+    .step-fieldset legend {
+        font-size: 1.1em;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- Style du Conteneur Global pour l'Alignement --- */
+.see-video.cta-discover-map {
+    /* Utilisation de Flexbox pour aligner l'image et le texte */
+    display: flex;
+    align-items: center; /* Centre verticalement le logo et le texte */
+    justify-content: center; /* Centre le contenu horizontalement */
+    gap: 8px; /* Espace entre le logo et le texte */
+    
+    /* Styles visuels (ajustez selon votre ancien bouton see-video) */
+    background-color: #676672; /* Jaune/doré pour le "Découvrir" (comme votre bouton 'Contactez-nous') */
+    color: #333; /* Texte foncé sur fond clair */
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.see-video.cta-discover-map:hover {
+    background-color: #676672;
+}
+
+/* ============================================== */
+/* === AJUSTEMENT DES TROIS BOUTONS D'ACTION === */
+/* ============================================== */
+
+/* Conteneur pour l'alignement horizontal et le centrage */
+.buttons {
+    display: flex; 
+    gap: 20px; /* Espace entre les boutons */
+    justify-content: center; /* Centre horizontalement */
+    align-items: center; /* Centre verticalement */
+    margin-top: 30px; 
+    flex-wrap: wrap; /* Permet le passage à la ligne sur mobile */
+}
+
+/* Style de base des liens transformés en boutons */
+.btn, .see-video.cta-discover-map {
+    /* Standardisation de la taille pour un look professionnel */
+    padding: 12px 25px; 
+    font-size: 1.1em;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 5px; 
+    text-decoration: none; 
+    cursor: pointer;
+    transition: background-color 0.3s;
+    /* Assure que l'icône/logo s'aligne avec le texte */
+    display: inline-flex; 
+    align-items: center; 
+}
+
+/* ------------------------------------------- */
+/* B. Couleurs Spécifiques */
+/* ------------------------------------------- */
+
+/* 1. Bouton "Commander mes Verres" (Nouveau - Vert pour l'action) */
+.btn-verres {
+    background-color: #2ECC71; /* Vert vif */
+    color: white;
+    margin-top: 50px;
+}
+.btn-verres:hover {
+    background-color: #27AE60;
+}
+
+/* 2. Bouton "Commander mes Lentilles" (Gris foncé/Noir pour la différenciation) */
+.btn-lentilles {
+    background-color: #27AE60; /* Gris foncé */
+    color: white;
+    margin-top: 50px;
+}
+.btn-lentilles:hover {
+    background-color: #27AE60;
+}
+
+/* 3. Bouton "Découvrir Sensasionnel Optique" (Jaune/Doré) */
+.see-video.cta-discover-map {
+    background-color: white; /* Jaune/doré */
+    color: #333; 
+    gap: 8px; /* Espace entre le logo et le texte */
+    margin-top: -50px;
+    margin-left: 100px;
+    object-fit: cover;
+}
+.see-video.cta-discover-map:hover {
+    background-color: #F1C40F;
+}
+/* ============================================== */
+/* === AJUSTEMENT DU BOUTON DÉCOUVRIR (MAPS) === */
+/* ============================================== */
+
+/* Cible le conteneur du bouton pour l'alignement général */
+.see-video.cta-discover-map {
+    /* Maintient l'alignement Flexbox */
+    display: flex;
+    align-items: center; 
+    
+    /* Augmente le padding général si l'icône devient plus grande */
+    padding: 15px 30px; 
+    gap: 12px; /* Augmente l'espace entre le logo et le texte */
+    
+    background-color: white; /* Jaune/doré */
+    color: #333; 
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.sensasionnel-logo {
+    width: 30px; 
+    height: 30px;
+    
+    border-radius: 50%; 
+    
+    /* 1. L'ajustement pour forcer le remplissage du conteneur (cercle) */
+    object-fit: cover; 
+    
+    /* 2. L'assurance qu'aucune marge ou padding ne réduise l'espace de l'image */
+    padding: 0; 
+    margin: 0; 
+    
+    /* 3. Style visuel (bordure blanche pour trancher) */
+    border: 2px solid white; 
+    
+    /* 4. Box-Shadow demandé ci-dessous */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.4); 
+}
+/* Ajustement pour l'alignement sur mobile */
+@media (max-width: 768px) {
+    .see-video.cta-discover-map {
+        /* Assure que l'image ne devienne pas trop grande sur mobile */
+        padding: 12px 20px;
+        width: 85%;
+    }
+}
+/* ------------------------------------------- */
+/* C. Logo et Responsive */
+/* ------------------------------------------- */
+
+.sensasionnel-logo {
+    width: 50px; 
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Gestion du Mobile (Les boutons s'empilent pour ne pas être trop petits) */
+@media (max-width: 768px) {
+    .buttons {
+        flex-direction: column; /* Passe en colonne sur petit écran */
+        gap: 15px;
+    }
+    .btn, .see-video.cta-discover-map {
+        width: 85%; /* S'étale sur la largeur pour être facile à cliquer */
+        max-width: 350px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================== */
+/* === AJUSTEMENT DE LA POSITION DU TEXTE D'ACCROCHE === */
+/* ============================================== */
+
+/* Cible le conteneur du texte et des boutons */
+.home-section .right {
+    /* Utilise Flexbox pour organiser les éléments dans la colonne */
+    display: flex;
+    /* Aligne les éléments verticalement du haut vers le bas */
+    flex-direction: column; 
+    /* Centre tous les éléments enfants (span, h1, p, div.buttons) horizontalement */
+    align-items: center; 
+    
+    /* Définit l'alignement du texte à l'intérieur des balises */
+    text-align: center;
+    /* Assurez-vous que cette colonne prend bien la place nécessaire */
+    /* width: 50%; (si vous utilisez une structure 50/50 pour gauche/droite) */
+    position: absolute;
+    margin-top: -40px;
+    margin-right: -350px;
+}
+
+/* Assurez-vous que le conteneur des boutons est aligné avec le texte au-dessus */
+.buttons {
+    /* Maintient les boutons au centre de la colonne droite */
+    justify-content: center; 
+    /* Assurez-vous que les marges sont correctes par rapport au texte */
+    margin-top: 25px; 
+    margin-right: -50px;
+}
+
+
+/* Règle pour centrer le titre et le paragraphe s'ils sont trop larges */
+.home-section .right h1,
+.home-section .right p {
+    max-width: 600px; /* Limite la largeur pour une meilleure lisibilité */
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center; /* Assure que le texte est bien centré */
+}
+
+/* Pour le span de vision qui doit être au-dessus */
+.home-section .right .text-right {
+    margin-bottom: 5px; /* Petit espace sous le span */
+    /* Si vous voulez qu'il soit plus discret, vous pouvez changer sa couleur ou sa taille */
+}
+
+/* --- Responsive (pour s'assurer que le centrage fonctionne sur tous les écrans) --- */
+@media (max-width: 992px) {
+    .home-section .right {
+        /* Ajustement du padding ou de la largeur si nécessaire sur tablette */
+        padding-top: 40px;
+    }
+}
+
+/* ============================================== */
+/* === STYLES POUR LA PAGE COMMANDE DE VERRES === */
+/* (Réutilise la structure des lentilles mais avec une autre couleur) */
+/* ============================================== */
+
+/* Conteneur principal de la forme Verres */
+.verres-form-container {
+    max-width: 700px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); /* Ombre légèrement plus marquée */
+}
+
+.verres-form-container h1 {
+    text-align: center;
+    color: #4A235A; /* Violet foncé / Aubergine (sophistiqué) */
+    margin-bottom: 10px;
+}
+
+/* On réutilise les styles des fieldsets et form-group déjà définis (si vous les avez conservés) */
+/* Si les classes suivantes n'existent pas dans votre STYLE.css, ajoutez-les : */
+
+/* .step-fieldset {
+    border: 1px solid #dee2e6;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+.step-fieldset legend {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #4A235A;
+    padding: 0 10px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #343a40;
+} 
+*/
+
+/* Style du bouton d'envoi (CTA) - Couleur différente pour les verres */
+.cta-submit-button-verres {
+    background-color: #AF7AC5; /* Lavande/Violet (couleur douce et professionnelle) */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 8px rgba(175, 122, 197, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cta-submit-button-verres:hover {
+    background-color: #9C64C5;
+}
+
+
+
+
+
+
+
+
+
+.commitment-section1 {
+    padding: 60px 20px;
+    background-color: #f8f8f8; /* Fond très léger pour faire ressortir la section */
+    text-align: center;
+}
+
+.commitment-section1 h2 {
+    font-size: 2.2em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* Utilisation de CSS Grid pour aligner les trois blocs */
+.commitment-grid1 {
+    display: grid;
+    /* Crée 3 colonnes de taille égale */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; /* Espace entre les blocs */
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.commitment-item1 {
+    padding: 20px;
+    text-align: center;
+}
+
+.commitment-item1 .icon {
+    /* Style des emojis/icônes */
+    font-size: 3em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.commitment-item1 h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.commitment-item1 p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* --- Responsive (Empilement sur mobile/tablette) --- */
+@media (max-width: 900px) {
+    .commitment-grid1 {
+        /* Passe de 3 à 2 colonnes sur tablette */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .commitment-grid1 {
+        /* Passe à 1 colonne sur mobile */
+        grid-template-columns: 1fr;
+    }
+    .commitment-section1 h2 {
+        font-size: 1.8em;
+    }
+}
+/* ============================================== */
+/* === BANNIÈRE D'ANNONCE DÉFILANTE (TOP BAR) === */
+/* ============================================== */
+
+/* Conteneur principal (barre noire/gris foncé) */
+.top-announcement-banner {
+    background-color: #333333; /* Gris foncé, très visible */
+    color: white;
+    overflow: hidden; /* Cache les messages qui ne sont pas affichés */
+    height: 40px; /* Hauteur fixe pour la barre */
+    display: flex;
+    align-items: center;
+    position: relative; /* Base pour le positionnement absolu du slider */
+}
+
+/* Conteneur de tous les messages (le 'slider') */
+.banner-slider {
+    display: flex;
+    width: 200%; /* Important: doit contenir les deux messages (2 * 100%) */
+    height: 100%;
+    
+    /* L'animation fait défiler les messages horizontalement */
+    animation: slide-messages 10s infinite alternate; /* 10s pour l'aller-retour */
+}
+
+/* Chaque message individuel */
+.banner-message {
+    width: 50%; /* Chaque message prend la moitié du slider */
+    flex-shrink: 0; /* Empêche le rétrécissement */
+    display: flex;
+    justify-content: center; /* Centre horizontalement le contenu */
+    align-items: center; /* Centre verticalement le contenu */
+    font-size: 0.9em;
+}
+
+/* Texte mis en évidence */
+.highlight-text {
+    font-weight: bold;
+    color: #F7DC6F; /* Votre couleur jaune/doré */
+}
+
+/* Bouton d'action à l'intérieur de la bannière */
+.banner-cta {
+    background-color: #F1C40F; /* Rouge vif pour l'urgence */
+    color: white;
+    text-decoration: none;
+    padding: 3px 8px;
+    margin-left: 15px;
+    border-radius: 3px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.banner-cta:hover {
+    background-color: #F1C40F;
+}
+
+/* --- DÉFINITION DE L'ANIMATION DE DÉFILEMENT --- */
+@keyframes slide-messages {
+    /* 0% - 40%: Affiche le Message 1 */
+    0%   { transform: translateX(0); }
+    40%  { transform: translateX(0); }
+    
+    /* 50%: Début de la transition vers le Message 2 */
+    50%  { transform: translateX(-50%); } 
+
+    /* 90% - 100%: Affiche le Message 2 */
+    90%  { transform: translateX(-50%); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Ajustement Responsive pour Mobile */
+@media (max-width: 600px) {
+    .banner-message p {
+        /* Réduire la police sur mobile pour que tout tienne */
+        font-size: 0.8em;
+    }
+    .banner-cta {
+        margin-left: 10px;
+        padding: 2px 5px;
+    }
+}
+
+
+
+
+
+
+
+/* ============================================== */
+/* === DÉFINITION DES VARIABLES (CRITIQUE) === */
+/* ============================================== */
+:root {
+    /* La couleur orange de votre logo 'Sensationnel Optique' */
+    --color-logo-orange: #FF7F50; 
+    /* Le noir/gris pour le texte */
+    --color-text-dark: #333; 
+    /* Une couleur d'accentuation (pour les boutons) */
+    --color-accent-purple: #9B59B6; 
+}
+
+
+/* ============================================== */
+/* === STYLE DE L'INDICATEUR DE MATCH (PARFAIT) === */
+/* ============================================== */
+
+/* Conteneur principal (pour l'alignement et l'espacement) */
+.face-match-indicator {
+    display: flex;
+    flex-wrap: wrap; /* Assure que les boutons passent à la ligne si l'espace manque */
+    gap: 10px; /* Espace entre chaque bouton */
+    margin: 15px 0; /* Marge au-dessus et en dessous */
+    padding: 5px 0;
+    position: relative;
+}
+
+/* Style de base des boutons (pill shape) */
+.face-type {
+    display: inline-block;
+    padding: 8px 16px; /* Plus grand pour une meilleure lisibilité */
+    border-radius: 20px; /* Forme de pilule */
+    font-size: 0.9em;
+    font-weight: 700; /* Gras pour l'importance */
+    text-transform: uppercase; /* Met le texte en majuscules */
+    letter-spacing: 0.5px;
+    
+    /* Style par défaut (non recommandé ou neutre) */
+    background-color: #f0f0f0; 
+    color: var(--color-text-light); /* Texte plus léger */
+    transition: all 0.3s ease; /* Transition douce pour le survol */
+    cursor: default;
+}
+
+/* Styles pour les formes IDEALES (recommandées) */
+/* C'est là que le style "parfait" entre en jeu, en utilisant une couleur forte et une ombre */
+.face-type.round, 
+.face-type.square, 
+.face-type.heart, 
+.face-type.oval {
+    /* Utilisation de la couleur d'accentuation ou de l'orange du logo pour le contraste */
+    background-color: var(--color-logo-orange); 
+    color: white; 
+    box-shadow: 0 4px 10px rgba(255, 127, 80, 0.3); /* Ombre douce orange */
+    transform: scale(1.05); /* Rendre les boutons recommandés légèrement plus grands */
+    border: 1px solid var(--color-logo-orange);
+}
+
+/* Effet de survol sur les boutons recommandés (pour une touche interactive) */
+.face-type.round:hover, 
+.face-type.square:hover, 
+.face-type.heart:hover {
+    background-color: #E66736; /* Orange un peu plus foncé */
+    box-shadow: 0 6px 15px rgba(255, 127, 80, 0.4);
+    transform: scale(1.08);
+}
+
+/* ============================================== */
+/* === STYLE DU LIEN VERS LE GUIDE DE VISAGE === */
+/* ============================================== */
+
+.guide-link {
+    /* Style de base pour un lien d'information important */
+    font-size: 0.95em; 
+    color: #007bff; /* Bleu standard pour un lien cliquable */
+    text-decoration: underline; /* Ligne sous le texte */
+    display: block; /* Prend toute la largeur disponible */
+    margin-top: 15px;
+    padding: 5px 0;
+    cursor: pointer;
+    text-align: center; /* Centre le lien dans la div (optionnel, mais propre) */
+    
+    /* Ajout d'une transition pour l'effet de survol */
+    transition: color 0.2s ease-in-out, text-decoration-color 0.2s ease-in-out;
+}
+
+.guide-link:hover {
+    /* Effet de survol : assombrir la couleur pour indiquer la clicabilité */
+    color: #0056b3; 
+    text-decoration-color: #0056b3;
+}
+
+/* Style pour l'icône du point d'interrogation */
+.guide-link .fa-question-circle { 
+    margin-left: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
